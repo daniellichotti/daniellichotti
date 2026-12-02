@@ -1,5 +1,5 @@
 # 👋 Olá, eu sou Daniel Lichotti
-Portifólio: [dlichotti.cloud](dlichotti.cloud)
+Portifólio: [https://dlichotti.cloud](https://dlichotti.cloud)
 
 Sou professor de programação e desenvolvedor apaixonado por tecnologia, infraestrutura, sistemas embarcados e projetos **hands-on**. Gosto de entender como as coisas funcionam por baixo do capô — seja código, redes, servidores ou hardware.
 
